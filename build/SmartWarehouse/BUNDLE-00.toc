@@ -1,0 +1,3 @@
+([('SmartWarehouse',
+   '/Users/raminkhalilov/Desktop/ERP_Sklad/dist/SmartWarehouse',
+   'EXECUTABLE')],)
